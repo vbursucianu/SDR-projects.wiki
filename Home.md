@@ -24,3 +24,6 @@ You can find in this page multiple references for getting started with some basi
 - [DSPguru](https://dspguru.com/)
 - [SDR 4 Engineers](https://www.analog.com/en/education/education-library/software-defined-radio-for-engineers.html)
 - [SDR Using MATLAB](https://www.mathworks.com/campaigns/offers/download-rtl-sdr-ebook.html?elqCampaignId=10588)
+
+### MIMO references:
+- [Alamouti-Space-Time-Block-Coding](https://www.nutaq.com/blog/alamouti-space-time-block-coding)
